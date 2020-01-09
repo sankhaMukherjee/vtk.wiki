@@ -13,4 +13,5 @@
     3. [Module Index](https://sankhamukherjee.github.io/vtk//py-modindex.html)
     4. [Generating the API reference](./Generating-the-API-Reference)
 4. [Contributing](./Contributing)
+5. [References](./References)
 
